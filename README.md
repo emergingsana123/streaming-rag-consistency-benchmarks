@@ -19,7 +19,6 @@ Contents: [1. Repository & frozen version](#1-repository--frozen-version) ·
 
 ## 1. Repository & frozen version
 
-- **Repository:** https://github.com/imdevshah/ragtear/tree/testbranch
 - **Frozen input data** (identical bytes for every experiment; hashes also in `data/task1-5000-split/manifest.json`):
 
 | File | Contents | SHA-256 |
@@ -120,7 +119,7 @@ The exact environment of the last run is recorded in `results/environment.json`.
 ### One command
 
 ```bash
-git clone -b testbranch https://github.com/imdevshah/ragtear.git && cd ragtear
+git clone https://github.com/emergingsana123/streaming-rag-consistency-benchmarks.git
 ollama pull qwen3:8b          # only for the answer-level evaluation
 ./run_all.sh --with-e2e       # add --skip-llm to skip Ollama
 ```
